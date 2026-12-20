@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StylePOS/StylePOS.vcxproj" Id="d3b22bae-67d8-4f0c-8b78-97ab9505f818" />
+</Solution>
